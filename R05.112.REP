@@ -1,0 +1,59 @@
+﻿<SYNTAX>
+<Header>
+<Vertion>9</Vertion>
+</Header>
+<fconfig>
+<type>REPORT</type><group>
+<langth>R05.1 เธฃเธฒเธขเธฅเธฐเน€เธญเธตเธขเธ”เธชเธดเธเธเนเธฒ</langth>
+<langen>R05.1 Item Description</langen>
+<langch>CHR05. เธฃเธฒเธขเธฅเธฐเน€เธญเธตเธขเธ”เธชเธดเธเธเนเธฒ</langch>
+</group><name>
+<langth>R05.112 เธฃเธฒเธขเธเธฒเธ เธฃเธฒเธเธฒเธเธฒเธขเธชเธดเธเธเนเธฒ (เนเธชเธ”เธเธเธณเธเธงเธเนเธเธซเธเนเธงเธขเธขเนเธญเธข)</langth>
+<langen>R05.112 Price list (Display Quantity Sub Unit)</langen>
+<langch>CHR05.105 Price list</langch>
+</name><datawindow>d_05112_p27092022</datawindow><filter>it</filter><callfunc></callfunc><groupcal/><refilter/><id>99999999</id><Funcpermission>G</Funcpermission><f_scrip_after_retrieve>
+</f_scrip_after_retrieve><arguments></arguments><reportname>
+<langth>เธฃเธฒเธขเธเธฒเธ เธฃเธฒเธเธฒเธเธฒเธขเธชเธดเธเธเนเธฒ (เนเธชเธ”เธเธเธณเธเธงเธเนเธเธซเธเนเธงเธขเธขเนเธญเธข)</langth>
+<langen>Price list (Display Quantity Sub Unit)</langen>
+<langch>CHPrice list Report</langch>
+</reportname><top>550</top><bottom>550</bottom><left>500</left><right>500</right><zoom>100</zoom>
+</fconfig>
+<dw>$PBExportHeader$d_05112_p27092022.srd
+release 12.5;
+datawindow(units=3 timer_interval=0 color=1073741824 brushmode=0 transparency=0 gradient.angle=0 gradient.color=8421504 gradient.focus=0 gradient.repetition.count=0 gradient.repetition.length=100 gradient.repetition.mode=0 gradient.scale=100 gradient.spread=100 gradient.transparency=0 picture.blur=0 picture.clip.bottom=0 picture.clip.left=0 picture.clip.right=0 picture.clip.top=0 picture.mode=0 picture.scale.x=100 picture.scale.y=100 picture.transparency=0 processing=0 HTMLDW=no print.printername="" print.documentname="" print.orientation = 0 print.margin.left = 500 print.margin.right = 500 print.margin.top = 550 print.margin.bottom = 550 print.paper.source = 0 print.paper.size = 0 print.canusedefaultprinter=yes print.prompt=no print.buttons=no print.preview.buttons=no print.cliptext=no print.overrideprintjob=no print.collate=yes print.background=no print.preview.background=no print.preview.outline=yes hidegrayline=no showbackcoloronxp=no picture.file="" )
+header(height=2963 color="536870912" transparency="0" gradient.color="8421504" gradient.transparency="0" gradient.angle="0" brushmode="0" gradient.repetition.mode="0" gradient.repetition.count="0" gradient.repetition.length="100" gradient.focus="0" gradient.scale="100" gradient.spread="100" )
+summary(height=0 color="536870912" transparency="0" gradient.color="8421504" gradient.transparency="0" gradient.angle="0" brushmode="0" gradient.repetition.mode="0" gradient.repetition.count="0" gradient.repetition.length="100" gradient.focus="0" gradient.scale="100" gradient.spread="100" )
+footer(height=0 color="536870912" transparency="0" gradient.color="8421504" gradient.transparency="0" gradient.angle="0" brushmode="0" gradient.repetition.mode="0" gradient.repetition.count="0" gradient.repetition.length="100" gradient.focus="0" gradient.scale="100" gradient.spread="100" )
+detail(height=687 color="536870912" transparency="0" gradient.color="8421504" gradient.transparency="0" gradient.angle="0" brushmode="0" gradient.repetition.mode="0" gradient.repetition.count="0" gradient.repetition.length="100" gradient.focus="0" gradient.scale="100" gradient.spread="100" )
+table(column=(type=long updatewhereclause=yes name=cf_items_ordinary dbname="ITEMS.CF_ITEMS_ORDINARY" )
+ column=(type=char(200) updatewhereclause=yes name=cf_itemid dbname="ITEMS.CF_ITEMID" )
+ column=(type=char(1020) updatewhereclause=yes name=cf_itemname dbname="ITEMS.CF_ITEMNAME" )
+ column=(type=decimal(4) updatewhereclause=yes name=cf_basemultiple dbname="ITEMUNIT.CF_BASEMULTIPLE" )
+ column=(type=char(400) updatewhereclause=yes name=cf_unitname dbname="CF_UNITNAME" )
+ column=(type=long updatewhereclause=yes name=cf_levelno dbname="ITEMPRICELEVEL.CF_LEVELNO" )
+ column=(type=decimal(4) updatewhereclause=yes name=cf_itempricelevel_price dbname="ITEMPRICELEVEL.CF_ITEMPRICELEVEL_PRICE" )
+ column=(type=decimal(4) updatewhereclause=yes name=cf_fmlprice dbname="ITEMPRICELEVEL.CF_FMLPRICE" )
+ column=(type=char(400) updatewhereclause=yes name=cf_fmldiscount dbname="ITEMPRICELEVEL.CF_FMLDISCOUNT" )
+ column=(type=char(400) updatewhereclause=yes name=cf_fmldiscountitem dbname="ITEMPRICELEVEL.CF_FMLDISCOUNTITEM" )
+ column=(type=char(1020) updatewhereclause=yes name=cf_comments dbname="ITEMPRICELEVEL.CF_COMMENTS" )
+ column=(type=decimal(4) updatewhereclause=yes name=cf_bottomprice dbname="ITEMUNIT.CF_BOTTOMPRICE" )
+ column=(type=decimal(4) updatewhereclause=yes name=cf_topprice dbname="ITEMUNIT.CF_TOPPRICE" )
+ column=(type=long updatewhereclause=yes name=cf_sysitemgroupl1id dbname="ITEMS.CF_SYSITEMGROUPL1ID" )
+ column=(type=long updatewhereclause=yes name=cf_sysitemgroupl2id dbname="ITEMS.CF_SYSITEMGROUPL2ID" )
+ column=(type=long updatewhereclause=yes name=cf_sysitemgroupl3id dbname="ITEMS.CF_SYSITEMGROUPL3ID" )
+ column=(type=long updatewhereclause=yes name=cf_sysitemgroupl4id dbname="ITEMS.CF_SYSITEMGROUPL4ID" )
+ column=(type=long updatewhereclause=yes name=cf_sysitemgroupl5id dbname="ITEMS.CF_SYSITEMGROUPL5ID" )
+ column=(type=char(400) updatewhereclause=yes name=cf_itemgroupl1_groupname dbname="CF_ITEMGROUPL1_GROUPNAME" )
+ column=(type=char(400) updatewhereclause=yes name=cf_itemgroupl2_groupname dbname="CF_ITEMGROUPL2_GROUPNAME" )
+ column=(type=char(400) updatewhereclause=yes name=cf_itemgroupl3_groupname dbname="CF_ITEMGROUPL3_GROUPNAME" )
+ column=(type=char(400) updatewhereclause=yes name=cf_itemgroupl4_groupname dbname="CF_ITEMGROUPL4_GROUPNAME" )
+ column=(type=char(400) updatewhereclause=yes name=cf_itemgroupl5_groupname dbname="CF_ITEMGROUPL5_GROUPNAME" )
+ column=(type=long updatewhereclause=yes name=cf_itemgroupl1_ordinary dbname="CF_ITEMGROUPL1_ORDINARY" )
+ column=(type=long updatewhereclause=yes name=cf_itemgroupl2_ordinary dbname="CF_ITEMGROUPL2_ORDINARY" )
+ column=(type=long updatewhereclause=yes name=cf_itemgroupl3_ordinary dbname="CF_ITEMGROUPL3_ORDINARY" )
+ column=(type=long updatewhereclause=yes name=cf_itemgroupl4_ordinary dbname="CF_ITEMGROUPL4_ORDINARY" )
+ column=(type=long updatewhereclause=yes name=cf_itemgroupl5_ordinary dbname="CF_ITEMGROUPL5_ORDINARY" )
+ column=(type=decimal(4) updatewhereclause=yes name=cf_price dbname="CF_PRICE" )
+ column=(type=char(1020) updatewhereclause=yes name=cf_company dbname="CF_COMPANY" )
+ retrieve="SELECT   ITEMS.ORDINARY AS CF_ITEMS_ORDINARY,
+			on deds

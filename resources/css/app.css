@@ -1,0 +1,133 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.jsx';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer base {
+    body {
+        @apply antialiased text-gray-800 text-base;
+    }
+}
+
+@keyframes fade-out {
+    0% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+}
+
+.animate-fade-out {
+    animation: fade-out 1s ease-out forwards;
+}
+
+@keyframes smooth-bounce {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.animate-smooth-bounce {
+    animation: smooth-bounce 0.4s ease-in-out;
+}
+
+/* New Animations for Modern UI */
+@keyframes fade-in-up {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fade-in-up 0.5s ease-out forwards;
+}
+
+@keyframes scale-in {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.animate-scale-in {
+    animation: scale-in 0.3s ease-out forwards;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-150%);
+    }
+    100% {
+        transform: translateX(150%);
+    }
+}
+
+.animate-shimmer {
+    animation: shimmer 2s infinite linear;
+}
+
+/* Global Modern Styles */
+.bg-modern-gradient {
+    @apply bg-gradient-to-br from-indigo-100 via-purple-50 to-pink-100 min-h-screen;
+}
+
+.glass-nav {
+    @apply bg-white/60 backdrop-blur-xl border-b border-white/40 shadow-sm sticky top-0 z-50;
+}
+
+.glass-panel {
+    @apply bg-white/60 backdrop-blur-2xl border border-white/50 shadow-xl;
+}
+
+.glass-input {
+    @apply bg-white/40 border-white/60 focus:bg-white/80 focus:border-indigo-400 focus:ring-4 focus:ring-indigo-500/10 transition-all duration-300 backdrop-blur-sm;
+}
+
+.glass-button {
+    @apply backdrop-blur-sm transition-all duration-300 active:scale-95;
+}
+
+/* Typography Enhancements */
+h1 {
+    @apply text-2xl sm:text-3xl lg:text-5xl font-extrabold tracking-tight;
+}
+
+h2 {
+    @apply text-xl sm:text-2xl lg:text-3xl font-bold;
+}
+
+h3 {
+    @apply text-lg sm:text-xl lg:text-2xl font-semibold;
+}
+
+/* Table Enhancements */
+.modern-table-header {
+    @apply bg-gradient-to-r from-indigo-600/90 to-purple-600/90 text-white backdrop-blur-md;
+}
+
+.modern-table-row {
+    @apply transition-all duration-200 hover:bg-white/60 hover:shadow-md border-b border-gray-100/30;
+}
