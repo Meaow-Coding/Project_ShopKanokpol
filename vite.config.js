@@ -3,18 +3,16 @@ import laravel from 'laravel-vite-plugin';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
+import { cloudflare } from "@cloudflare/vite-plugin";
+
 export default defineConfig({
     
-    plugins: [
-        react({
-            jsxRuntime: 'automatic',
-        }),
-        laravel({
-            input: ['resources/css/app.css', 'resources/js/app.jsx'],
-            refresh: true,
-        }),
-        tailwindcss(),
-    ],
+    plugins: [react({
+        jsxRuntime: 'automatic',
+    }), laravel({
+        input: ['resources/css/app.css', 'resources/js/app.jsx'],
+        refresh: true,
+    }), tailwindcss(), cloudflare()],
     build: {
         target: ['es2015', 'edge88', 'firefox78', 'chrome87', 'safari14'],
         minify: 'esbuild', // Use esbuild instead of terser (faster, no extra dependency)
